@@ -1,0 +1,583 @@
+{
+    "ErrorMessage": null,
+    "LastUpdated": "08-Dec-2026 18:30:00",
+    "Rows": [
+        {
+            "EffectiveTime": "08-Dec-2026 00:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4851
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 00:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4853
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 00:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4781
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 00:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4710
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 01:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4662
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 01:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4698
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 01:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4637
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 01:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4589
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 02:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4627
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 02:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4844
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 02:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4791
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 02:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4730
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 03:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4709
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 03:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4678
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 03:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4638
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 03:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4546
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 04:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4491
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 04:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4458
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 04:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4404
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 04:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4395
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 05:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4396
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 05:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4440
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 05:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4448
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 05:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4501
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 06:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4597
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 06:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4801
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 06:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 4891
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 06:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5060
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 07:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5269
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 07:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5570
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 07:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5710
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 07:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5868
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 08:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 5958
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 08:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6023
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 08:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6044
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 08:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6081
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 09:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6128
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 09:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6159
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 09:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6163
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 09:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6170
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 10:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6154
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 10:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6129
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 10:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6142
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 10:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6156
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 11:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6157
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 11:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6168
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 11:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6167
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 11:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6152
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 12:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6137
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 12:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6157
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 12:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6193
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 12:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6182
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 13:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6155
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 13:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6157
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 13:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6082
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 13:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6104
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 14:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6073
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 14:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6089
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 14:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6056
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 14:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6051
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 15:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6077
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 15:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6133
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 15:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6181
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 15:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6259
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 16:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6345
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 16:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6462
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 16:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6633
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 16:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6734
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 17:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6808
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 17:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6820
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 17:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6823
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 17:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6796
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6742
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6686
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": 6630
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 19:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 19:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 19:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 19:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 20:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 20:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 20:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 20:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 21:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 21:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 21:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 21:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 22:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 22:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 22:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 22:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 23:00:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 23:15:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 23:30:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 23:45:00",
+            "FieldName": "SYSTEM_DEMAND",
+            "Region": "ALL",
+            "Value": null
+        }
+    ],
+    "Status": "Success"
+}

@@ -1,0 +1,37 @@
+{
+    "ErrorMessage": null,
+    "LastUpdated": "08-Dec-2026 18:30:00",
+    "Rows": [
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "FUEL_COAL",
+            "Region": "ALL",
+            "Value": 0
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "FUEL_GAS",
+            "Region": "ALL",
+            "Value": 74136.54
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "FUEL_NET_IMPORT",
+            "Region": "ALL",
+            "Value": 360.91
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "FUEL_OTHER_FOSSIL",
+            "Region": "ALL",
+            "Value": 12816.85
+        },
+        {
+            "EffectiveTime": "08-Dec-2026 18:30:00",
+            "FieldName": "FUEL_RENEW",
+            "Region": "ALL",
+            "Value": 43277.6
+        }
+    ],
+    "Status": "Success"
+}
