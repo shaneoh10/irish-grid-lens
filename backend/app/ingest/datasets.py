@@ -58,7 +58,7 @@ DATASETS: dict[str, Dataset] = {
             partial(to_series_records, field_name="SOLAR_ACTUAL", column="solar_mw"),
         ),
         Dataset(
-            "co2emissions",
+            "co2emission",
             Co2Emissions,
             partial(to_series_records, field_name="CO2_EMISSIONS", column="tonnes_per_hour"),
         ),

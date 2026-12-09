@@ -25,3 +25,8 @@ reset-db:
 
 db-check:
 	docker compose exec db psql -U grid -d grid -c '\dt'
+	docker compose exec db psql -U grid -d grid -c 'select * from fuel_mix;'
+	docker compose exec db psql -U grid -d grid -c 'select count(*), min(effective_at), max(effective_at) from system_demand;'
+
+ingest:
+	cd backend && uv run python -m app.ingest.run
