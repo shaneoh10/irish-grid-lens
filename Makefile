@@ -14,3 +14,6 @@ up:
 
 down:
 	docker compose down
+
+migrate:
+	cd backend && uv run alembic upgrade head
