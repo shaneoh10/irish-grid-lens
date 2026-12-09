@@ -17,3 +17,11 @@ down:
 
 migrate:
 	cd backend && uv run alembic upgrade head
+
+reset-db:
+	docker compose down -v
+	docker compose up -d --wait db
+	cd backend && uv run alembic upgrade head
+
+db-check:
+	docker compose exec db psql -U grid -d grid -c '\dt'
