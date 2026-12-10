@@ -13,14 +13,12 @@ export function Home() {
         <span className="badge">Coming soon</span>
         <h1>Ireland's electricity grid, live.</h1>
         <p>
-          Generation mix, demand, CO₂ intensity and wholesale prices for the
-          Irish grid. We're building it right now.
+          Generation mix, demand, CO₂ intensity and wholesale prices for the Irish grid. We're
+          building it right now.
         </p>
       </main>
 
-      <footer className="footer">
-        © {currentYear} Irish Grid Lens
-      </footer>
+      <footer className="footer">© {currentYear} Irish Grid Lens</footer>
     </div>
   )
 }

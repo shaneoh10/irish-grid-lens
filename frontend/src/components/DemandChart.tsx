@@ -49,7 +49,14 @@ export function DemandChart() {
             formatter={(value) => `${Number(value).toLocaleString()} MW`}
           />
           <Legend />
-          <Line type="monotone" dataKey="demand" name="Actual" stroke="#14a76c" dot={false} strokeWidth={2} />
+          <Line
+            type="monotone"
+            dataKey="demand"
+            name="Actual"
+            stroke="#14a76c"
+            dot={false}
+            strokeWidth={2}
+          />
           <Line
             type="monotone"
             dataKey="forecast"
