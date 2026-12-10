@@ -1,0 +1,52 @@
+import { DemandChart } from '../components/DemandChart'
+import { MixPieChart } from '../components/MixPieChart'
+import { useCurrentMix, useSeries } from '../hooks/useGrid'
+import { formatClock } from '../lib/format'
+
+export function Dashboard() {
+  const mix = useCurrentMix()
+  const demand = useSeries('demand')
+
+  const latestDemand = demand.data?.points.at(-1)
+
+  return (
+    <div className="layout">
+      <header className="header">
+        <div className="brand">
+          Irish Grid <span>Pulse</span>
+        </div>
+      </header>
+
+      <main className="dashboard">
+        <section className="stats">
+          <div className="card">
+            <div className="stat-label">Renewables now</div>
+            <div className="stat-value">
+              {mix.data ? `${mix.data.renewable_percent.toFixed(1)}%` : '–'}
+            </div>
+            {mix.data && <div className="muted">as of {formatClock(mix.data.time)}</div>}
+          </div>
+          <div className="card">
+            <div className="stat-label">System demand</div>
+            <div className="stat-value">
+              {latestDemand ? `${Math.round(latestDemand.value).toLocaleString()} MW` : '–'}
+            </div>
+            {latestDemand && <div className="muted">as of {formatClock(latestDemand.time)}</div>}
+          </div>
+        </section>
+
+        <section className="card">
+          <h2>Generation mix</h2>
+          <MixPieChart />
+        </section>
+
+        <section className="card">
+          <h2>Demand: actual vs forecast</h2>
+          <DemandChart />
+        </section>
+      </main>
+
+      <footer className="footer">Data: EirGrid. Times shown in Irish time.</footer>
+    </div>
+  )
+}
