@@ -5,12 +5,15 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.api import router
 from app.config import get_settings
 from app.db import get_session
 
 settings = get_settings()
 
 app = FastAPI(title="Irish Grid Lens API", version="0.1.0")
+
+app.include_router(router)
 
 app.add_middleware(
     CORSMiddleware,
