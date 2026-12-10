@@ -13,7 +13,7 @@ export function Dashboard() {
     <div className="layout">
       <header className="header">
         <div className="brand">
-          Irish Grid <span>Pulse</span>
+          Irish Grid<span>Lens</span>
         </div>
       </header>
 
