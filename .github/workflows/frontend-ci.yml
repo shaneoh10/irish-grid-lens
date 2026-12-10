@@ -45,6 +45,9 @@ jobs:
       - name: Lint
         run: npm run lint -- --deny-warnings
 
+      - name: Format check
+        run: npm run format:check
+
       - name: Typecheck
         run: npm run typecheck
 
