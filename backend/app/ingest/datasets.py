@@ -3,8 +3,8 @@ from dataclasses import dataclass
 from datetime import date
 from functools import partial
 from typing import Any
-from urllib.parse import quote
 
+from app.ingest import sources
 from app.ingest.eirgrid import to_fuel_mix_records, to_series_records
 from app.models import (
     Base,
@@ -15,7 +15,6 @@ from app.models import (
     SystemDemand,
     WindActual,
 )
-from app.ingest import sources
 
 
 @dataclass(frozen=True)

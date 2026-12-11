@@ -1,26 +1,25 @@
 import asyncio
+import json
 from datetime import datetime
+from typing import Any, cast
 from zoneinfo import ZoneInfo
 
-import httpx
-
 from app.db import SessionLocal
-from app.ingest.datasets import DATASETS
-from app.ingest.store import save
+from app.ingest.pipeline import process
+from app.ingest.sources import AREAS, fetch
 
 DUBLIN = ZoneInfo("Europe/Dublin")
 
 
 async def main() -> None:
     today = datetime.now(DUBLIN).date()
-    async with httpx.AsyncClient(timeout=30) as client, SessionLocal() as session:
-        for area, dataset in DATASETS.items():
+    async with SessionLocal() as session:
+        for area in AREAS:
             try:
-                response = await client.get(dataset.url(today))
-                response.raise_for_status()
-                records = dataset.parse(response.json())
-                inserted = await save(session, dataset.model, records, overwrite=dataset.overwrite)
-                print(f"{area}: {len(records)} fetched, {inserted} saved")
+                raw = await asyncio.to_thread(fetch, area, today)
+                payload = cast(dict[str, Any], json.loads(raw))
+                parsed, saved = await process(session, area, payload)
+                print(f"{area}: {parsed} fetched, {saved} saved")
             except Exception as exc:
                 await session.rollback()
                 print(f"{area}: FAILED - {exc}")
