@@ -1,3 +1,4 @@
+import gzip
 from datetime import UTC, date, datetime
 
 import pytest
@@ -5,7 +6,20 @@ import pytest
 from app.ingest.collector import days_to_fetch, object_key
 from app.ingest.datasets import DATASETS
 from app.ingest.processor import area_from_key
-from app.ingest.sources import AREAS, url
+from app.ingest.sources import AREAS, _decode, url
+
+
+def test_decode_gzip() -> None:
+    assert _decode(gzip.compress(b'{"a": 1}'), "gzip") == b'{"a": 1}'
+
+
+def test_decode_plain() -> None:
+    assert _decode(b'{"a": 1}', None) == b'{"a": 1}'
+
+
+def test_decode_rejects_unknown_encoding() -> None:
+    with pytest.raises(ValueError, match="Unsupported"):
+        _decode(b"x", "br")
 
 
 def test_sources_match_registry() -> None:
