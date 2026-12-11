@@ -1,6 +1,6 @@
 # Irish Grid Lens
 
-A dashboard for the Irish electricity grid: current generation mix, system demand against forecast, and (soon) wind, solar and CO₂ trends. Data is collected from EirGrid's Smart Grid Dashboard every 15 minutes, stored in Postgres, and served to a React frontend through a read-only FastAPI service.
+A dashboard for the Irish electricity grid: current generation mix, system demand against forecast, and (soon) wind, solar and CO₂ trends. Data is collected from EirGrid every 15 minutes, stored in Postgres, and served to a React frontend through a read-only FastAPI service.
 
 > **Status:** frontend, API and ingestion logic work locally. The AWS infrastructure (Terraform), scheduled Lambdas and CI/CD deploy pipeline are in progress. See [Roadmap](#roadmap).
 
