@@ -30,3 +30,6 @@ db-check:
 
 ingest:
 	cd backend && uv run python -m app.ingest.run
+
+lambda-build:
+	docker build --platform linux/amd64 -f backend/Dockerfile.lambda -t grid-lambda:local backend
