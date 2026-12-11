@@ -15,8 +15,7 @@ from app.models import (
     SystemDemand,
     WindActual,
 )
-
-BASE_URL = "https://www.eirgrid.ie/api/graph-data"
+from app.ingest import sources
 
 
 @dataclass(frozen=True)
@@ -27,8 +26,7 @@ class Dataset:
     overwrite: bool = False  # True where upstream revises values (forecasts)
 
     def url(self, day: date) -> str:
-        # Built manually: %b is locale-dependent, so keep this English-only
-        return f"{BASE_URL}?area={self.area}&region=ALL&date={quote(day.strftime('%d %b %Y'))}"
+        return sources.url(self.area, day)
 
 
 # Verify the area and field_name values against the real dashboard calls
