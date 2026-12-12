@@ -1,3 +1,4 @@
+import { Co2Chart } from '../components/Co2Chart'
 import { DemandChart } from '../components/DemandChart'
 import { MixPieChart } from '../components/MixPieChart'
 import { WindSolarChart } from '../components/WindSolarChart'
@@ -21,14 +22,14 @@ export function Dashboard() {
       <main className="dashboard">
         <section className="stats">
           <div className="card">
-            <div className="stat-label">Renewables now</div>
+            <div className="stat-label">Renewables Now</div>
             <div className="stat-value">
               {mix.data ? `${mix.data.renewable_percent.toFixed(1)}%` : '–'}
             </div>
             {mix.data && <div className="muted">as of {formatClock(mix.data.time)}</div>}
           </div>
           <div className="card">
-            <div className="stat-label">System demand</div>
+            <div className="stat-label">System Demand</div>
             <div className="stat-value">
               {latestDemand ? `${Math.round(latestDemand.value).toLocaleString()} MW` : '–'}
             </div>
@@ -37,18 +38,23 @@ export function Dashboard() {
         </section>
 
         <section className="card">
-          <h2>Generation mix</h2>
+          <h2>Generation Fuel Mix</h2>
           <MixPieChart />
         </section>
 
         <section className="card">
-          <h2>Demand: actual vs forecast</h2>
+          <h2>Demand: Actual vs Forecast</h2>
           <DemandChart />
         </section>
 
         <section className="card">
-          <h2>Wind and solar generation</h2>
+          <h2>Wind and Solar Generation</h2>
           <WindSolarChart />
+        </section>
+
+        <section className="card">
+          <h2>CO₂ Emissions</h2>
+          <Co2Chart />
         </section>
       </main>
 
