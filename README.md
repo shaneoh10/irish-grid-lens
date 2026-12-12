@@ -235,6 +235,6 @@ The always-on pieces (ALB, Fargate, RDS) dominate the bill; Lambda, S3 and SQS c
 - [ ] Container image for the Lambdas
 - [ ] Terraform: VPC, S3, SQS, RDS, Lambdas, EventBridge, ECS, CloudFront, IAM
 - [ ] CD pipeline: deploy to AWS after tests pass (GitHub OIDC, no long-lived keys)
-- [ ] Wind, solar and CO₂ charts
+- [x] Wind, solar and CO₂ charts
 - [ ] Wholesale price data (SEM day-ahead) to compare against renewable share
 - [ ] CloudWatch alarms for failed collector runs
