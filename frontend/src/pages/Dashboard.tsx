@@ -1,5 +1,6 @@
 import { DemandChart } from '../components/DemandChart'
 import { MixPieChart } from '../components/MixPieChart'
+import { WindSolarChart } from '../components/WindSolarChart'
 import { useCurrentMix, useSeries } from '../hooks/useGrid'
 import { formatClock } from '../lib/format'
 
@@ -43,6 +44,11 @@ export function Dashboard() {
         <section className="card">
           <h2>Demand: actual vs forecast</h2>
           <DemandChart />
+        </section>
+
+        <section className="card">
+          <h2>Wind and solar generation</h2>
+          <WindSolarChart />
         </section>
       </main>
 
